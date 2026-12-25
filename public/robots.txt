@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://lyricsdev.rizkyrohan.ai.id/sitemap.xml
