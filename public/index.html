@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lyricsdev Generator - Video Lirik Lagu Gaya Kode (VS Code)</title>
+  <meta name="description" content="Buat video lirik lagu vertikal 9:16 bergaya editor kode VS Code. Masukkan judul lagu dan potongan waktu, dapatkan link video siap bagikan.">
+  <meta name="keywords" content="lyricsdev, video lirik, lirik lagu, lyrics video, video kode, generator video lirik, VS Code, rizkyrohan">
+  <meta name="author" content="rizkyrohan">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="canonical" href="https://lyricsdev.rizkyrohan.ai.id/">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/icon-192.png?v=2" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lyricsdev generator">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Lyricsdev Generator - Video Lirik Lagu Gaya Kode (VS Code)">
+  <meta property="og:description" content="Buat video lirik lagu vertikal 9:16 bergaya editor kode VS Code. Masukkan judul lagu dan potongan waktu, dapatkan link video siap bagikan.">
+  <meta property="og:url" content="https://lyricsdev.rizkyrohan.ai.id/">
+  <meta property="og:image" content="https://lyricsdev.rizkyrohan.ai.id/og-image.png?v=2">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lyricsdev Generator - Video Lirik Lagu Gaya Kode (VS Code)">
+  <meta name="twitter:description" content="Buat video lirik lagu vertikal 9:16 bergaya editor kode VS Code. Masukkan judul lagu dan potongan waktu, dapatkan link video siap bagikan.">
+  <meta name="twitter:image" content="https://lyricsdev.rizkyrohan.ai.id/og-image.png?v=2">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Lyricsdev generator", "url": "https://lyricsdev.rizkyrohan.ai.id/", "description": "Buat video lirik lagu vertikal 9:16 bergaya editor kode VS Code. Masukkan judul lagu dan potongan waktu, dapatkan link video siap bagikan.", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web browser", "inLanguage": "id", "isAccessibleForFree": true, "image": "https://lyricsdev.rizkyrohan.ai.id/og-image.png?v=2", "author": {"@type": "Person", "name": "rizkyrohan", "url": "https://rizkyrohan.ai.id"}}</script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="gh-header">
+  <div class="gh-header-inner">
+    <a class="brand" href="/">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg>
+      <span><span class="slash">rizkyrohan /</span> lyricsdev</span>
+    </a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#docs">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h6M8 11h6"/></svg>
+        <span>Dokumentasi</span>
+      </a>
+      <a href="https://rizkyrohan.ai.id" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></svg>
+        <span>Dapatkan API key</span>
+      </a>
+      <a href="https://rizkyrohan.ai.id" target="_blank" rel="noopener" aria-label="Situs rizkyrohan.ai.id">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+        <span>rizkyrohan.ai.id</span>
+      </a>
+    </nav>
+  </div>
+</header>
+<main class="layout">
+  <section class="control" aria-labelledby="title">
+    <h1 id="title" class="reveal">Lirik lagu jadi video kode</h1>
+    <p class="lead reveal" style="--d:.06s">Ketik judul lagu dan pilih potongan sampai <span data-maxsec>33</span> detik. Hasilnya video vertikal yang liriknya diketik seperti baris kode, lengkap dengan link siap bagikan.</p>
+    <form id="form" class="box reveal" style="--d:.12s" novalidate>
+      <div class="box-header">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        Buat video
+      </div>
+      <div class="box-body">
+        <div class="field">
+          <label for="key">API key</label>
+          <div class="key-active" id="key-active" hidden>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></svg>
+            <span>Sesi aktif</span>
+            <code id="key-hint"></code>
+            <button class="btn btn-sm" id="logout" type="button">Ganti key</button>
+          </div>
+          <div id="key-form">
+            <div class="input-group">
+              <input id="key" name="key" type="password" autocomplete="off" spellcheck="false" placeholder="Tempel API key kamu" class="mono">
+              <button class="icon-btn" id="toggle-key" type="button" aria-label="Tampilkan API key" aria-pressed="false">
+                <svg id="ic-eye" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+                <svg id="ic-eye-off" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><path d="M3 3l18 18M10.6 5.1A10.7 10.7 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4M6.5 6.6A17 17 0 0 0 2 12s3.6 7 10 7a10 10 0 0 0 4.4-1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>
+              </button>
+            </div>
+            <label class="check"><input type="checkbox" id="remember"> Ingat saya selama 30 hari</label>
+            <p class="hint">Pakai key milikmu dari <a href="https://rizkyrohan.ai.id" target="_blank" rel="noopener">rizkyrohan.ai.id</a>. Key disimpan sebagai cookie sesi HttpOnly dan hilang saat browser ditutup, kecuali "Ingat saya" dicentang.</p>
+          </div>
+        </div>
+        <div class="field">
+          <label for="song">Judul lagu</label>
+          <input id="song" name="song" type="text" autocomplete="off" placeholder="Company - Justin Bieber">
+          <p class="hint">Tambahkan nama artis agar hasil pencarian lebih tepat.</p>
+        </div>
+        <div class="field">
+          <span class="label" id="range-label">Potongan lagu</span>
+          <div class="range" role="group" aria-labelledby="range-label">
+            <div>
+              <label for="from" class="sublabel">Mulai</label>
+              <input id="from" class="mono" type="text" inputmode="numeric" value="00:00" placeholder="00:00" aria-describedby="range-hint">
+            </div>
+            <span class="sep" aria-hidden="true">sampai</span>
+            <div>
+              <label for="to" class="sublabel">Selesai</label>
+              <input id="to" class="mono" type="text" inputmode="numeric" value="00:30" placeholder="00:30" aria-describedby="range-hint">
+            </div>
+          </div>
+          <p class="hint" id="range-hint">Format menit:detik. Panjang potongan maksimal <span data-maxsec>33</span> detik.</p>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" id="submit" type="submit">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            Buat video
+          </button>
+        </div>
+        <div class="status" id="status" role="status" aria-live="polite" hidden></div>
+      </div>
+    </form>
+    <div class="result box" id="result" hidden>
+      <div class="box-header">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+        Video siap
+      </div>
+      <div class="box-body">
+        <dl class="meta">
+          <dt>Judul</dt><dd id="r-title"></dd>
+          <dt>Artis</dt><dd id="r-artist"></dd>
+          <dt>Durasi</dt><dd id="r-duration"></dd>
+        </dl>
+        <label for="r-url" style="display:block;font-weight:600;margin-bottom:6px">Link video</label>
+        <div class="urlrow">
+          <input id="r-url" type="text" readonly>
+          <button class="btn" id="copy" type="button" aria-label="Salin link video">
+            <svg id="ic-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+            <svg id="ic-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            <span id="copy-text">Salin</span>
+          </button>
+          <a class="btn" id="download" href="#" target="_blank" rel="noopener" aria-label="Buka video di tab baru">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+            Buka
+          </a>
+        </div>
+        <details class="json">
+          <summary>Lihat respons JSON</summary>
+          <pre id="r-json"></pre>
+        </details>
+      </div>
+    </div>
+    <section class="box" id="history-box" aria-labelledby="hist-title">
+      <div class="box-header">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <h2 id="hist-title">Riwayat</h2>
+        <span class="count" id="hist-count">0</span>
+        <button class="btn btn-sm" id="hist-clear" type="button" hidden>Hapus semua</button>
+      </div>
+      <div class="box-body flush">
+        <ul class="hist" id="hist-list"></ul>
+        <p class="empty" id="hist-empty">Belum ada video. Video yang kamu buat muncul di sini.</p>
+      </div>
+    </section>
+  </section>
+  <aside class="stage reveal" id="stage" style="--d:.2s" aria-label="Pratinjau video">
+    <div class="phone">
+      <div class="idle" id="idle" aria-hidden="true">
+        <span class="ln" style="--n:30;--s:.5s"><span class="k">export async function </span><span class="f">company</span><span class="y">(</span></span>
+        <span class="ln" style="--n:29;--s:1.4s">  <span class="a">Artists</span>: [<span class="g">'Justin Bieber'</span>],</span>
+        <span class="ln" style="--n:3;--s:2.3s"><span class="y">)</span> {</span>
+        <span class="ln" style="--n:25;--s:2.9s">  <span class="k">await </span><span class="v">song</span>.<span class="a">play</span><span class="y">(</span><span class="v">lyrics</span><span class="y">)</span></span>
+        <span class="ln" style="--n:14;--s:3.8s">  <span class="k">return </span><span class="v">video</span></span>
+        <span class="ln" style="--n:1;--s:4.6s">}</span>
+      </div>
+      <video id="player" controls playsinline loop hidden></video>
+      <div class="busy" id="busy" hidden>
+        <div>
+          <div class="spin" aria-hidden="true"></div>
+          <div id="busy-text">Membuat video</div>
+        </div>
+      </div>
+    </div>
+    <p class="stage-note">Rasio 9:16, 576 x 1026 piksel, cocok untuk status, Reels, dan Shorts.</p>
+  </aside>
+  <section class="docs box reveal" style="--d:.18s" id="docs" aria-labelledby="docs-title">
+    <div class="box-header">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h6M8 11h6"/></svg>
+      <h2 id="docs-title">Dokumentasi API</h2>
+    </div>
+    <div class="box-body">
+      <p>Satu endpoint untuk membuat video. Proses memakan waktu sekitar 20 sampai 120 detik tergantung panjang potongan, jadi atur timeout klien minimal 5 menit. Setiap request wajib membawa API key milikmu dari <a href="https://rizkyrohan.ai.id" target="_blank" rel="noopener">rizkyrohan.ai.id</a>.</p>
+      <h3>Endpoint</h3>
+<pre><code><span class="method">GET</span><span data-origin>https://lyricsdev.rizkyrohan.ai.id</span>/api/lyricsdev?q=judul lagu&amp;duration=00:00 - 00:30</code></pre>
+      <p><code>POST</code> dengan body JSON <code>{ "q": "...", "duration": "..." }</code> juga didukung.</p>
+      <h3>Parameter</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Nama</th><th>Wajib</th><th>Keterangan</th></tr></thead>
+          <tbody>
+            <tr><td><code>x-api-key</code></td><td>Ya*</td><td>API key, dikirim lewat header. Alternatif: query atau body <code>key</code> (kurang disarankan karena bisa tercatat di log), atau cookie sesi dari <code>/api/session</code>. Urutan prioritas: header, query/body, cookie.</td></tr>
+            <tr><td><code>q</code></td><td>Ya</td><td>Judul lagu, boleh disertai artis. Contoh: <code>Company - Justin Bieber</code>. Alias: <code>title</code>, <code>judul</code>.</td></tr>
+            <tr><td><code>duration</code></td><td>Tidak</td><td>Rentang <code>mulai - selesai</code> dalam <code>mm:ss</code> atau <code>hh:mm:ss</code>. Maksimal <span data-maxsec>33</span> detik (diatur lewat <code>maxFrames</code> di <code>setting.js</code>), kelebihannya dipotong. Jika kosong, dipakai potongan awal sepanjang batas itu. Alias: <code>durasi</code>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Sesi dan API key</h3>
+      <p>Halaman web menyimpan API key sebagai cookie <code>lyricsdev_key</code> (HttpOnly, SameSite=Strict, Secure di HTTPS), jadi key tidak bisa dibaca JavaScript. Tanpa "Ingat saya", cookie hilang saat browser ditutup. Dengan "Ingat saya", cookie bertahan 30 hari. Klien API biasa cukup memakai header <code>x-api-key</code>.</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Request</th><th>Keterangan</th></tr></thead>
+          <tbody>
+            <tr><td><code>GET /api/session</code></td><td>Cek sesi. Respons: <code>{ loggedIn, keyHint }</code>, key hanya tampil sebagian.</td></tr>
+            <tr><td><code>POST /api/session</code></td><td>Simpan key. Body JSON <code>{ "key": "...", "remember": true }</code> dengan <code>Content-Type: application/json</code>.</td></tr>
+            <tr><td><code>DELETE /api/session</code></td><td>Hapus cookie sesi.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:12px">Riwayat video (maksimal 20 terakhir) disimpan di <code>localStorage</code> browser, bukan di server, jadi tidak ikut pindah ke perangkat lain.</p>
+      <h3>Contoh request</h3>
+<pre><code>curl -G "<span data-origin>https://lyricsdev.rizkyrohan.ai.id</span>/api/lyricsdev" \
+  -H "x-api-key: KEY_KAMU" \
+  --data-urlencode "q=Company - Justin Bieber" \
+  --data-urlencode "duration=00:00 - 00:30" \
+  --max-time 300</code></pre>
+      <h3>Mode stream dan cek cepat</h3>
+      <p>Tambahkan <code>stream=1</code> untuk menerima progres per baris JSON (<code>application/x-ndjson</code>). Baris <code>{"event":"progress","message":"Merender video","pct":55}</code> adalah progres, dan baris terakhir berisi hasil seperti respons biasa. Tanpa parameter ini respons tetap satu JSON.</p>
+      <p><code>GET /api/lyricsdev?ping=1</code> mengecek apakah fungsi, ffmpeg, dan font termuat.</p>
+      <h3>Respons sukses (200)</h3>
+<pre><code>{
+  "status": true,
+  "creator": "rizkyrohan",
+  "result": {
+    "videoUrl": "https://.../video.mp4",
+    "titleSong": "Company",
+    "artistsSong": "Justin Bieber",
+    "duration": "00:00 - 00:30"
+  }
+}</code></pre>
+      <h3>Respons gagal</h3>
+<pre><code>{
+  "status": false,
+  "creator": "rizkyrohan",
+  "message": "Lagu tidak ditemukan"
+}</code></pre>
+      <div class="tablewrap" style="margin-top:12px">
+        <table>
+          <thead><tr><th>Kode</th><th>Penyebab</th></tr></thead>
+          <tbody>
+            <tr><td><code>400</code></td><td>Parameter <code>q</code> kosong, format durasi salah, atau rentang waktu tidak valid.</td></tr>
+            <tr><td><code>401</code></td><td>API key kosong atau tidak valid.</td></tr>
+            <tr><td><code>415</code></td><td>Content-Type bukan JSON pada <code>POST /api/session</code>.</td></tr>
+            <tr><td><code>404</code></td><td>Lagu, lirik per kata, atau lirik di rentang waktu itu tidak ditemukan.</td></tr>
+            <tr><td><code>405</code></td><td>Method selain GET, POST, atau OPTIONS.</td></tr>
+            <tr><td><code>429</code></td><td>Limit API key habis.</td></tr>
+            <tr><td><code>500</code></td><td>Render, download audio, atau upload gagal.</td></tr>
+            <tr><td><code>503</code></td><td>Antrean render penuh, atau memori render melebihi batas. Coba lagi sebentar atau pakai potongan lebih pendek.</td></tr>
+            <tr><td><code>504</code></td><td>Total waktu proses melebihi batas server (default 10 menit). Coba potongan lebih pendek.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <span>&copy; 2026 rizkyrohan. All rights reserved.</span>
+  <a href="https://rizkyrohan.ai.id" target="_blank" rel="noopener">rizkyrohan.ai.id</a>
+</footer>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  // Contoh di dokumentasi memakai domain tempat halaman ini dibuka.
+  Array.prototype.forEach.call(document.querySelectorAll('[data-origin]'), function (el) { el.textContent = location.origin; });
+  var MAX_LEN = 33, HIST_KEY = 'lyricsdev_history', HIST_MAX = 20;
+  var form = $('form'), keyEl = $('key'), song = $('song'), from = $('from'), to = $('to');
+  var submit = $('submit'), statusEl = $('status');
+  var resultEl = $('result'), player = $('player'), idle = $('idle'), busy = $('busy'), busyText = $('busy-text');
+  var loggedIn = false, timer = null;
+  var IC_PLAY = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+  var IC_COPY = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>';
+  var IC_CHECK = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  var IC_TRASH = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>';
+  /* ---------- Request helper ---------- */
+  // Menjelaskan balasan non-JSON dari server/platform dengan status dan potongan isinya.
+  function describe(status, text) {
+    var snip = String(text || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 140);
+    var hint = status === 404 ? 'Endpoint API tidak ditemukan. Pastikan server.js, api/, dan Library/ sudah di-upload lalu server di-restart.'
+      : status === 504 || status === 524 ? 'Batas waktu server habis. Coba potongan lebih pendek.'
+      : status === 500 ? 'Server error. Lihat tab Console di panel untuk penyebabnya.'
+      : status === 413 ? 'Permintaan terlalu besar.'
+      : 'Balasan server tidak dikenali.';
+    return 'Server membalas ' + status + '. ' + hint + (snip ? ' (' + snip + ')' : '');
+  }
+  // Memanggil API dalam mode stream: progres dibaca per baris, hasil akhir di baris terakhir.
+  function streamGenerate(url, onProgress) {
+    var last = null, step = '';
+    function handle(line) {
+      if (!line.trim()) return;
+      var o;
+      try { o = JSON.parse(line); } catch (e) { return; }
+      if (o.event === 'progress') { step = o.message; onProgress(o); }
+      else if (o.status !== undefined) last = o;
+    }
+    function finish() {
+      if (!last) {
+        var e = new Error('Koneksi terputus saat "' + (step || 'memulai') + '". Biasanya batas waktu server habis. Coba potongan yang lebih pendek.');
+        throw e;
+      }
+      if (!last.status) {
+        var err = new Error(last.message || 'Gagal membuat video');
+        err.status = last.code;
+        throw err;
+      }
+      return last;
+    }
+    return fetch(url).then(function (res) {
+      var ct = res.headers.get('content-type') || '';
+      if (ct.indexOf('ndjson') < 0) {
+        return res.text().then(function (text) {
+          var data = null;
+          try { data = JSON.parse(text); } catch (e) {}
+          var err = new Error(data && data.message ? data.message : describe(res.status, text));
+          err.status = res.status;
+          throw err;
+        });
+      }
+      if (!res.body || !res.body.getReader) {
+        return res.text().then(function (text) { text.split('\n').forEach(handle); return finish(); });
+      }
+      var reader = res.body.getReader(), dec = new TextDecoder(), buf = '';
+      function pump() {
+        return reader.read().then(function (r) {
+          if (r.done) { handle(buf); return finish(); }
+          buf += dec.decode(r.value, { stream: true });
+          var parts = buf.split('\n');
+          buf = parts.pop();
+          parts.forEach(handle);
+          return last ? finish() : pump();
+        });
+      }
+      return pump();
+    });
+  }
+  function request(method, url, body) {
+    var opt = { method: method, headers: {} };
+    if (method !== 'GET') opt.headers['Content-Type'] = 'application/json';
+    if (body !== undefined) opt.body = JSON.stringify(body);
+    return fetch(url, opt).then(function (res) {
+      return res.text().then(function (text) {
+        var data = null;
+        try { data = JSON.parse(text); } catch (e) {}
+        var err;
+        if (!data) {
+          err = new Error(describe(res.status, text));
+          err.status = res.status;
+          throw err;
+        }
+        if (!res.ok || !data.status) {
+          err = new Error(data.message || 'Permintaan gagal');
+          err.status = res.status;
+          throw err;
+        }
+        return data;
+      });
+    });
+  }
+  /* ---------- Batas durasi dari server (maxFrames di setting.js) ---------- */
+  function paintMax() {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-maxsec]'), function (el) { el.textContent = MAX_LEN; });
+  }
+  request('GET', '/api/lyricsdev?config=1').then(function (j) {
+    if (j.result && j.result.maxSeconds) { MAX_LEN = j.result.maxSeconds; paintMax(); }
+  }).catch(function () {});
+  /* ---------- Session ---------- */
+  try { localStorage.removeItem('lyricsdev_key'); } catch (e) {}
+  function setSession(info) {
+    loggedIn = !!(info && info.loggedIn);
+    $('key-active').hidden = !loggedIn;
+    $('key-form').hidden = loggedIn;
+    $('key-hint').textContent = loggedIn ? info.keyHint : '';
+  }
+  request('GET', '/api/session').then(function (j) { setSession(j.result); }).catch(function () {});
+  $('logout').addEventListener('click', function () {
+    request('DELETE', '/api/session').catch(function () {}).then(function () {
+      setSession(null);
+      keyEl.value = '';
+      keyEl.focus();
+    });
+  });
+  $('toggle-key').addEventListener('click', function () {
+    var show = keyEl.type === 'password';
+    keyEl.type = show ? 'text' : 'password';
+    $('ic-eye').hidden = show;
+    $('ic-eye-off').hidden = !show;
+    this.setAttribute('aria-pressed', String(show));
+    this.setAttribute('aria-label', show ? 'Sembunyikan API key' : 'Tampilkan API key');
+  });
+  /* ---------- Utils ---------- */
+  function toSec(s) {
+    var t = String(s).trim();
+    if (!/^\d+:\d+(?::\d+)?$/.test(t)) return null;
+    var p = t.split(':').map(Number);
+    return p.length === 3 ? p[0] * 3600 + p[1] * 60 + p[2] : p[0] * 60 + p[1];
+  }
+  function showStatus(text, isError, withBar) {
+    statusEl.hidden = false;
+    statusEl.className = 'status' + (isError ? ' error' : '');
+    statusEl.textContent = '';
+    var span = document.createElement('span');
+    span.id = 'st-text';
+    span.textContent = text;
+    statusEl.appendChild(span);
+    if (withBar) {
+      var bar = document.createElement('div');
+      bar.className = 'bar';
+      var fill = document.createElement('i');
+      fill.id = 'st-bar';
+      bar.appendChild(fill);
+      statusEl.appendChild(bar);
+    }
+  }
+  var busyMsg = 'Memulai', busyPct = 1, busyT0 = 0;
+  function paintBusy() {
+    var secs = Math.round((Date.now() - busyT0) / 1000);
+    var t = $('st-text'), b = $('st-bar');
+    if (t) t.textContent = busyMsg + ' (' + Math.round(busyPct) + '%, ' + secs + ' detik). Jangan tutup halaman ini.';
+    if (b) b.style.width = busyPct + '%';
+    busyText.textContent = busyMsg + ' ' + Math.round(busyPct) + '%';
+  }
+  function onProgress(o) {
+    busyMsg = o.message || busyMsg;
+    if (typeof o.pct === 'number') busyPct = Math.max(busyPct, o.pct);
+    paintBusy();
+  }
+  function startBusy() {
+    busyMsg = 'Memulai';
+    busyPct = 1;
+    busyT0 = Date.now();
+    busy.hidden = false;
+    showStatus('', false, true);
+    paintBusy();
+    timer = setInterval(paintBusy, 1000);
+  }
+  function stopBusy() { clearInterval(timer); busy.hidden = true; }
+  function copyText(value, done) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(value).then(done, function () {});
+    } else {
+      var t = document.createElement('textarea');
+      t.value = value;
+      document.body.appendChild(t);
+      t.select();
+      try { document.execCommand('copy'); done(); } catch (e) {}
+      document.body.removeChild(t);
+    }
+  }
+  function playVideo(url) {
+    if (!/^https?:\/\//i.test(url)) return;
+    idle.hidden = true;
+    player.hidden = false;
+    player.src = url;
+    player.play().catch(function () {});
+  }
+  /* ---------- History (localStorage) ---------- */
+  function loadHist() {
+    try {
+      var a = JSON.parse(localStorage.getItem(HIST_KEY) || '[]');
+      return Array.isArray(a) ? a : [];
+    } catch (e) { return []; }
+  }
+  function saveHist(list) {
+    try { localStorage.setItem(HIST_KEY, JSON.stringify(list.slice(0, HIST_MAX))); } catch (e) {}
+  }
+  function ago(ts) {
+    var s = Math.round((Date.now() - ts) / 1000);
+    if (s < 60) return 'baru saja';
+    var m = Math.round(s / 60);
+    if (m < 60) return m + ' menit lalu';
+    var h = Math.round(m / 60);
+    if (h < 24) return h + ' jam lalu';
+    var d = Math.round(h / 24);
+    if (d < 30) return d + ' hari lalu';
+    return new Date(ts).toLocaleDateString('id-ID');
+  }
+  function actionBtn(icon, label, onClick, extra) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'icon-action' + (extra ? ' ' + extra : '');
+    b.innerHTML = icon;
+    b.title = label;
+    b.setAttribute('aria-label', label);
+    b.addEventListener('click', function () { onClick(b); });
+    return b;
+  }
+  function renderHistory() {
+    var list = loadHist();
+    var ul = $('hist-list');
+    ul.textContent = '';
+    $('hist-count').textContent = list.length;
+    $('hist-empty').hidden = list.length > 0;
+    $('hist-clear').hidden = list.length === 0;
+    list.forEach(function (item) {
+      var li = document.createElement('li');
+      var main = document.createElement('div');
+      main.className = 'hist-main';
+      var title = document.createElement('div');
+      title.className = 'hist-title';
+      title.textContent = item.title + (item.artist ? ' - ' + item.artist : '');
+      var meta = document.createElement('div');
+      meta.className = 'hist-meta';
+      meta.textContent = item.duration + ' \u00b7 ' + ago(item.ts);
+      main.appendChild(title);
+      main.appendChild(meta);
+      var actions = document.createElement('div');
+      actions.className = 'hist-actions';
+      actions.appendChild(actionBtn(IC_PLAY, 'Putar video', function () {
+        playVideo(item.url);
+        $('stage').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }));
+      actions.appendChild(actionBtn(IC_COPY, 'Salin link video', function (b) {
+        copyText(item.url, function () {
+          b.innerHTML = IC_CHECK;
+          setTimeout(function () { b.innerHTML = IC_COPY; }, 1400);
+        });
+      }));
+      actions.appendChild(actionBtn(IC_TRASH, 'Hapus dari riwayat', function () {
+        saveHist(loadHist().filter(function (x) { return x.id !== item.id; }));
+        renderHistory();
+      }, 'danger'));
+      li.appendChild(main);
+      li.appendChild(actions);
+      ul.appendChild(li);
+    });
+  }
+  function addHistory(r) {
+    var list = loadHist().filter(function (x) { return x.url !== r.videoUrl; });
+    list.unshift({
+      id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+      title: r.titleSong, artist: r.artistsSong, duration: r.duration, url: r.videoUrl, ts: Date.now()
+    });
+    saveHist(list);
+    renderHistory();
+  }
+  var clearTimer = null;
+  $('hist-clear').addEventListener('click', function () {
+    var b = this;
+    if (!b.dataset.armed) {
+      b.dataset.armed = '1';
+      b.textContent = 'Yakin hapus semua?';
+      clearTimer = setTimeout(reset, 3000);
+      return;
+    }
+    clearTimeout(clearTimer);
+    reset();
+    saveHist([]);
+    renderHistory();
+    function reset() { delete b.dataset.armed; b.textContent = 'Hapus semua'; }
+  });
+  renderHistory();
+  /* ---------- Submit ---------- */
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var typedKey = keyEl.value.trim();
+    var q = song.value.trim();
+    if (!loggedIn && !typedKey) { showStatus('Isi API key dulu. Dapatkan di rizkyrohan.ai.id.', true); keyEl.focus(); return; }
+    if (!q) { showStatus('Isi judul lagu dulu.', true); song.focus(); return; }
+    var a = toSec(from.value), b = toSec(to.value);
+    if (a === null) { showStatus('Format waktu mulai salah. Pakai menit:detik, contoh 00:00.', true); from.focus(); return; }
+    if (b === null) { showStatus('Format waktu selesai salah. Pakai menit:detik, contoh 00:30.', true); to.focus(); return; }
+    if (b <= a) { showStatus('Waktu selesai harus lebih besar dari waktu mulai.', true); to.focus(); return; }
+    if (b - a > MAX_LEN) { showStatus('Potongan maksimal ' + MAX_LEN + ' detik. Kurangi rentang waktunya.', true); to.focus(); return; }
+    submit.disabled = true;
+    resultEl.hidden = true;
+    startBusy();
+    var url = '/api/lyricsdev?q=' + encodeURIComponent(q) +
+      '&duration=' + encodeURIComponent(from.value.trim() + ' - ' + to.value.trim());
+    var ready = loggedIn
+      ? Promise.resolve()
+      : request('POST', '/api/session', { key: typedKey, remember: $('remember').checked }).then(function (j) {
+          setSession(j.result);
+          keyEl.value = '';
+        });
+    ready
+      .then(function () { return streamGenerate(url + '&stream=1', onProgress); })
+      .then(function (json) {
+        var r = json.result;
+        $('r-title').textContent = r.titleSong;
+        $('r-artist').textContent = r.artistsSong;
+        $('r-duration').textContent = r.duration;
+        $('r-url').value = r.videoUrl;
+        $('download').href = r.videoUrl;
+        $('r-json').textContent = JSON.stringify(json, null, 2);
+        resultEl.hidden = false;
+        playVideo(r.videoUrl);
+        addHistory(r);
+        statusEl.hidden = true;
+        resultEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      })
+      .catch(function (err) {
+        if (err.status === 401) {
+          request('DELETE', '/api/session').catch(function () {});
+          setSession(null);
+        }
+        showStatus(err.message, true);
+      })
+      .then(function () {
+        stopBusy();
+        submit.disabled = false;
+      });
+  });
+  $('copy').addEventListener('click', function () {
+    var value = $('r-url').value;
+    if (!value) return;
+    copyText(value, function () {
+      $('ic-copy').hidden = true; $('ic-check').hidden = false; $('copy-text').textContent = 'Tersalin';
+      setTimeout(function () {
+        $('ic-copy').hidden = false; $('ic-check').hidden = true; $('copy-text').textContent = 'Salin';
+      }, 1600);
+    });
+  });
+})();
+</script>
+</body>
+</html>
